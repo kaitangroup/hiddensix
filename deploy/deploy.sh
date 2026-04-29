@@ -41,7 +41,7 @@ pm2 save
 echo ""
 echo "=============================="
 echo "  Deploy complete!"
-echo "  App running at: http://localhost:5000"
+echo "  App running at: http://localhost:4002"
 echo "  Public URL: https://hiddensix.com"
 echo ""
 echo "  Useful commands:"
