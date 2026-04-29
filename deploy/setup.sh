@@ -10,9 +10,9 @@ echo "=============================="
 echo "  HiddenSix Server Setup"
 echo "=============================="
 
-# --- 1. System update ---
+<!-- # --- 1. System update ---
 echo "[1/9] Updating system packages..."
-apt-get update -y && apt-get upgrade -y
+apt-get update -y && apt-get upgrade -y -->
 
 <!-- # --- 2. Install Node.js 20 ---
 echo "[2/9] Installing Node.js 20..."
