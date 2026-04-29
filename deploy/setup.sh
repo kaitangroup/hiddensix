@@ -35,7 +35,7 @@ apt-get install -y certbot python3-certbot-nginx -->
 
 # --- 6. Create app directory ---
 echo "[6/9] Creating app directory..."
-mkdir -p /var/www/hiddensix
+
 mkdir -p /var/log/hiddensix
 
 <!-- # --- 7. Copy app files ---
