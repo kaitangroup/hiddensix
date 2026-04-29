@@ -9,11 +9,11 @@ module.exports = {
       max_memory_restart: '512M',
       env: {
         NODE_ENV: 'production',
-        PORT: 5000,
+        PORT: 4002,
       },
       env_production: {
         NODE_ENV: 'production',
-        PORT: 5000,
+        PORT: 4002,
       },
       error_file: '/var/log/hiddensix/error.log',
       out_file: '/var/log/hiddensix/out.log',
